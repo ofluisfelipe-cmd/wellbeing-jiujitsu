@@ -1,0 +1,2066 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wellbeing Jiu Jitsu — Empower Your Mind, Strengthen Your Body</title>
+<meta name="description" content="Private Brazilian Jiu-Jitsu in New Zealand with Coach Oliveira (New Era Checkmat, Niterói). Beginner-friendly training that builds strength of mind and body.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  /* Dark surfaces — 3-step depth scale */
+  --bg:        #0a0a0a;
+  --surface:   #111111;
+  --surface-2: #191919;
+  --surface-3: #242424;
+
+  /* Borders */
+  --rule:      rgba(255,255,255,0.08);
+  --rule-hover:rgba(255,255,255,0.16);
+
+  /* Text */
+  --text:      #f0ede8;    /* warm white */
+  --text-2:    #9a9590;    /* muted */
+  --text-3:    #4a4540;    /* faint */
+
+  /* Accent — warm clay/ember, martial energy */
+  --accent:    #e05a28;
+  --accent-hi: #f06835;
+
+  /* Type */
+  --serif: 'Fraunces', Georgia, serif;
+  --sans:  'Inter', -apple-system, sans-serif;
+
+  --max: 1240px;
+  --r: 16px;
+  --r-lg: 28px;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 16px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Grain overlay — depth, not decoration */
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  pointer-events: none;
+  z-index: 200;
+  mix-blend-mode: screen;
+}
+
+.container { max-width: var(--max); margin: 0 auto; padding: 0 32px; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+/* ——— EYEBROW ——— */
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--text-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow::before {
+  content: "";
+  width: 20px;
+  height: 1px;
+  background: var(--text-3);
+  flex-shrink: 0;
+}
+.eyebrow--center::before { display: none; }
+.eyebrow--accent { color: var(--accent); }
+.eyebrow--accent::before { background: var(--accent); opacity: 0.6; }
+
+/* ——— DISPLAY TYPE ——— */
+.display {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  color: var(--text);
+}
+.display em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--text-2);
+}
+h1.display { font-size: clamp(2.8rem, 7vw, 6.5rem); }
+h2.display { font-size: clamp(2.2rem, 5.5vw, 4.5rem); }
+h3.display { font-size: clamp(1.5rem, 2.8vw, 2.2rem); line-height: 1.12; }
+
+.lede {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  color: var(--text-2);
+  max-width: 580px;
+  line-height: 1.7;
+}
+
+/* ——— BUTTONS ——— */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 30px;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(.2,.8,.2,1),
+              box-shadow 0.25s cubic-bezier(.2,.8,.2,1),
+              background 0.2s, color 0.2s, border-color 0.2s;
+  position: relative;
+}
+.btn:active { transform: translateY(1px) !important; }
+
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 0 0 0 rgba(224,90,40,0);
+}
+.btn-accent:hover {
+  background: var(--accent-hi);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px -10px rgba(224,90,40,0.45);
+}
+
+.btn-white {
+  background: var(--text);
+  color: var(--bg);
+}
+.btn-white:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px -10px rgba(240,237,232,0.25);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--rule-hover);
+}
+.btn-ghost:hover {
+  background: var(--surface-2);
+  border-color: var(--rule-hover);
+  transform: translateY(-2px);
+}
+
+/* ——— NAV ——— */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px 0;
+  transition: background 0.35s, backdrop-filter 0.35s, border-color 0.35s;
+  border-bottom: 1px solid transparent;
+}
+nav.scrolled {
+  background: rgba(10,10,10,0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom-color: var(--rule);
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-logo-svg { height: 30px; width: auto; }
+.nav-wordmark {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+.nav-wordmark em {
+  font-style: italic;
+  font-weight: 300;
+  opacity: 0.6;
+}
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: all 0.2s;
+  color: var(--text);
+}
+.nav-cta:hover {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+
+/* ——— HERO ——— */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 130px 0 80px;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(10,10,10,0.45) 0%, rgba(10,10,10,0.3) 40%, rgba(10,10,10,0.96) 100%),
+    url('images/coach-oliveira.jpg') center 20% / cover no-repeat,
+    var(--surface);
+}
+.hero-inner { position: relative; z-index: 2; }
+
+/* Logo block */
+.hero-logo-wrap {
+  text-align: center;
+  margin-bottom: 72px;
+  animation: fadeDown 1s ease both;
+}
+.hero-logo-svg {
+  height: clamp(72px, 11vw, 120px);
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+.hero-tagline {
+  margin-top: 14px;
+  font-size: 10.5px;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: rgba(240,237,232,0.45);
+  font-weight: 500;
+}
+
+/* Free class pill */
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(224,90,40,0.12);
+  border: 1px solid rgba(224,90,40,0.3);
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-hi);
+  margin-bottom: 28px;
+  backdrop-filter: blur(8px);
+  animation: fadeUp 1.1s 0s ease both;
+}
+.hero-pill-dot {
+  width: 6px; height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  animation: pulse 2s ease infinite;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 48px;
+  margin-bottom: 56px;
+}
+.hero h1 {
+  color: var(--text);
+  max-width: 13ch;
+  animation: fadeUp 1.2s 0.1s ease both;
+}
+.hero h1 em { color: rgba(240,237,232,0.45); }
+.hero-meta {
+  text-align: right;
+  font-size: 13px;
+  color: var(--text-2);
+  line-height: 1.9;
+  animation: fadeUp 1.2s 0.3s ease both;
+}
+.hero-meta strong {
+  color: var(--text);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  animation: fadeUp 1.2s 0.5s ease both;
+}
+
+/* Trust bar below CTAs */
+.hero-trust {
+  margin-top: 52px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 40px;
+  justify-content: start;
+  animation: fadeUp 1.2s 0.7s ease both;
+}
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.trust-num {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--text);
+}
+.trust-label {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--text-3);
+  font-weight: 500;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 28px; left: 50%;
+  transform: translateX(-50%);
+  color: var(--text-3);
+  font-size: 9.5px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: fadeUp 1.4s 1s ease both;
+}
+.scroll-indicator::after {
+  content: "";
+  width: 1px; height: 40px;
+  background: linear-gradient(180deg, var(--text-2), transparent);
+  animation: scrollPulse 2s ease infinite;
+}
+
+@keyframes scrollPulse {
+  0%,100% { transform: scaleY(1); opacity: 1; }
+  50%      { transform: scaleY(0.4) translateY(24px); opacity: 0.2; }
+}
+@keyframes pulse {
+  0%,100% { opacity: 1; }
+  50%      { opacity: 0.35; }
+}
+@keyframes fadeUp   { from { opacity:0; transform:translateY(28px) blur(4px); } to { opacity:1; transform:translateY(0) blur(0); } }
+@keyframes fadeDown { from { opacity:0; transform:translateY(-20px) blur(4px); } to { opacity:1; transform:translateY(0) blur(0); } }
+
+/* ——— MARQUEE ——— */
+.marquee {
+  background: var(--surface);
+  overflow: hidden;
+  padding: 22px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.marquee-track {
+  display: flex;
+  gap: 56px;
+  white-space: nowrap;
+  animation: marquee 40s linear infinite;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1.3rem, 2.2vw, 1.8rem);
+  color: var(--text-2);
+}
+.marquee-track span { display: inline-flex; align-items: center; gap: 56px; }
+.marquee-track span::after { content: "·"; color: var(--text-3); font-style: normal; }
+@keyframes marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+/* ——— SECTIONS ——— */
+section { padding: 120px 0; }
+
+.section-head {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  margin-bottom: 72px;
+  align-items: end;
+}
+.section-head-center {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 72px;
+}
+
+/* Scroll reveal — blur + opacity + translateY (Emil + Jakub method) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  filter: blur(3px);
+  transition: opacity 0.7s cubic-bezier(.2,.8,.2,1),
+              transform 0.7s cubic-bezier(.2,.8,.2,1),
+              filter 0.7s cubic-bezier(.2,.8,.2,1);
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+.reveal.delay-1 { transition-delay: 0.1s; }
+.reveal.delay-2 { transition-delay: 0.2s; }
+.reveal.delay-3 { transition-delay: 0.3s; }
+
+/* ——— SOCIAL PROOF BAR ——— */
+.proof-bar {
+  background: var(--surface);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 40px 0;
+}
+.proof-inner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  text-align: center;
+}
+.proof-item {
+  padding: 0 24px;
+  border-right: 1px solid var(--rule);
+}
+.proof-item:last-child { border-right: none; }
+.proof-num {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.proof-num em { font-style: italic; color: var(--accent); }
+.proof-label {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--text-3);
+  font-weight: 500;
+}
+
+/* ——— PROBLEM ——— */
+.problem { background: var(--bg); }
+.problem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border: 1px solid var(--rule);
+}
+.problem-item {
+  padding: 52px 36px;
+  border-right: 1px solid var(--rule);
+  transition: background 0.35s;
+  position: relative;
+}
+.problem-item::after {
+  content: "";
+  position: absolute;
+  bottom: 0; left: 36px; right: 36px;
+  height: 0;
+}
+.problem-item:last-child { border-right: none; }
+.problem-item:hover { background: var(--surface); }
+.problem-item .q-num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--text-3);
+  margin-bottom: 18px;
+  display: block;
+  letter-spacing: 0.05em;
+}
+.problem-item p {
+  font-family: var(--serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  font-style: italic;
+  color: var(--text);
+  font-weight: 300;
+  line-height: 1.35;
+}
+.problem-close {
+  margin-top: 72px;
+  text-align: center;
+}
+.problem-close p {
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.8rem);
+  font-weight: 400;
+  line-height: 1.4;
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--text);
+}
+.problem-close p em { font-style: italic; color: var(--text-2); }
+
+/* ——— SOLUTION ——— */
+.solution { background: var(--surface); }
+.solution-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+.solution-item {
+  background: var(--surface);
+  padding: 52px 32px;
+  transition: background 0.35s;
+  position: relative;
+  overflow: hidden;
+}
+.solution-item::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(.2,.8,.2,1);
+}
+.solution-item:hover { background: var(--surface-2); }
+.solution-item:hover::before { transform: scaleX(1); }
+.solution-item .num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 13px;
+  color: var(--text-3);
+  margin-bottom: 44px;
+  display: block;
+}
+.solution-item h3 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+.solution-item p { color: var(--text-2); font-size: 0.93rem; line-height: 1.65; }
+
+/* ——— WHY ——— */
+.why { background: var(--bg); }
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  margin-top: 40px;
+}
+.why-item {
+  background: var(--bg);
+  padding: 48px;
+  display: flex;
+  gap: 28px;
+  align-items: start;
+  transition: background 0.35s;
+}
+.why-item:hover { background: var(--surface); }
+.why-item-num {
+  font-family: var(--serif);
+  font-size: 2.8rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-3);
+  line-height: 1;
+  flex-shrink: 0;
+  min-width: 48px;
+}
+.why-item h3 {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+.why-item p { color: var(--text-2); font-size: 0.94rem; line-height: 1.65; }
+.why-tag {
+  text-align: center;
+  margin-top: 56px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 1.15rem;
+  color: var(--text-2);
+}
+
+/* ——— PHILOSOPHY ——— */
+.philosophy { background: var(--surface); padding: 140px 0; overflow: hidden; }
+.philosophy-intro { max-width: 760px; margin: 0 auto 96px; text-align: center; }
+.philosophy-intro .display { margin-top: 20px; margin-bottom: 24px; }
+.philosophy-intro p { color: var(--text-2); font-size: 1.1rem; line-height: 1.7; max-width: 580px; margin: 0 auto; }
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+.philosophy-card {
+  background: var(--surface);
+  padding: 64px 52px;
+  transition: background 0.4s;
+}
+.philosophy-card:hover { background: var(--surface-2); }
+.philosophy-card .letter {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 5.5rem;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: 28px;
+  opacity: 0.9;
+}
+.philosophy-card h3 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 14px;
+  letter-spacing: -0.01em;
+}
+.philosophy-card p { color: var(--text-2); line-height: 1.7; font-size: 0.97rem; max-width: 40ch; }
+.philosophy-tagline {
+  text-align: center;
+  margin-top: 80px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1.4rem, 3vw, 2.4rem);
+  color: var(--text-2);
+  letter-spacing: -0.01em;
+}
+.philosophy-tagline strong { color: var(--text); font-style: normal; font-weight: 500; }
+
+/* ——— COACH ——— */
+.coach { background: var(--bg); padding: 140px 0; }
+.coach-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 80px;
+  align-items: start;
+}
+.coach-media { position: sticky; top: 100px; }
+.coach-img-frame {
+  position: relative;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  background: var(--surface);
+}
+.coach-img-frame img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: grayscale(20%) contrast(1.05);
+}
+.coach-sticker {
+  position: absolute;
+  bottom: 24px; left: 24px; right: 24px;
+  background: rgba(10,10,10,0.88);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--rule-hover);
+  padding: 18px 22px;
+  border-radius: var(--r);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.coach-sticker-name {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.2;
+}
+.coach-sticker-sub {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text-2);
+  margin-top: 4px;
+}
+.belt-dot { width: 8px; height: 8px; background: var(--text); border-radius: 50%; }
+
+.coach-body p {
+  font-size: 1.05rem;
+  color: var(--text-2);
+  line-height: 1.75;
+  margin-bottom: 22px;
+}
+.coach-body p.first-para {
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  font-weight: 300;
+  line-height: 1.45;
+  color: var(--text);
+  margin-bottom: 40px;
+  letter-spacing: -0.01em;
+}
+.coach-body p.first-para::first-letter {
+  font-family: var(--serif);
+  font-size: 4.2rem;
+  line-height: 0.9;
+  float: left;
+  margin: 8px 14px 0 0;
+  font-weight: 400;
+  color: var(--accent);
+}
+.journey {
+  margin: 48px 0;
+  padding-left: 28px;
+  border-left: 1px solid var(--rule-hover);
+}
+.journey-item { position: relative; padding: 0 0 40px 20px; }
+.journey-item:last-child { padding-bottom: 0; }
+.journey-item::before {
+  content: "";
+  position: absolute;
+  left: -35px; top: 10px;
+  width: 12px; height: 12px;
+  background: var(--bg);
+  border: 2px solid var(--text-2);
+  border-radius: 50%;
+}
+.journey-item h4 {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.journey-item .jloc {
+  font-size: 10.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin-bottom: 10px;
+  display: block;
+}
+.journey-item p {
+  font-size: 0.97rem;
+  color: var(--text-2);
+  line-height: 1.65;
+  margin-bottom: 0;
+}
+.pull-quote {
+  margin: 48px 0 0;
+  padding: 28px 0 28px 28px;
+  border-left: 2px solid var(--accent);
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.45;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+/* ——— FOR NORMAL PEOPLE ——— */
+.real-life { background: var(--surface); }
+.real-life-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.real-life-story p {
+  color: var(--text-2);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+.real-life-stats { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.stat-tile {
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.stat-tile:hover { border-color: var(--rule-hover); transform: translateY(-2px); }
+.stat-tile--accent { background: var(--accent); border-color: var(--accent); }
+.stat-tile--accent .stat-label { color: rgba(255,255,255,0.7); }
+.stat-num { font-family: var(--serif); font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
+.stat-label { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--text-3); font-weight: 500; }
+
+.transfer-grid { margin-top: 96px; }
+.transfer-head { max-width: 680px; margin-bottom: 48px; }
+.transfer-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+}
+.transfer-card { background: var(--surface); padding: 40px 32px; transition: background 0.25s ease; }
+.transfer-card:hover { background: var(--surface-2); }
+.transfer-num { display: inline-block; font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--text-3); margin-bottom: 16px; letter-spacing: 0.05em; }
+.transfer-card h4 { font-family: var(--serif); font-size: 1.15rem; font-weight: 500; margin-bottom: 12px; letter-spacing: -0.01em; color: var(--text); }
+.transfer-card p { color: var(--text-2); font-size: 0.93rem; line-height: 1.65; }
+
+/* ——— GALLERY ——— */
+.gallery { background: var(--bg); padding: 120px 0; }
+.mats-block {
+  text-align: center;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 80px 48px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.mats-block .lede { max-width: 500px; margin: 24px auto 40px; }
+
+/* ——— PROGRAMS ——— */
+.programs { background: var(--surface); }
+.programs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 40px;
+  border-top: 1px solid var(--rule);
+}
+.program {
+  display: grid;
+  grid-template-columns: 100px 1fr auto;
+  gap: 40px;
+  align-items: center;
+  padding: 48px 0;
+  border-bottom: 1px solid var(--rule);
+  transition: padding 0.35s cubic-bezier(.2,.8,.2,1), background 0.3s;
+  cursor: default;
+}
+.program:hover { padding-left: 20px; padding-right: 20px; background: rgba(255,255,255,0.02); }
+.program-num {
+  font-family: var(--serif);
+  font-size: 3.5rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-3);
+  line-height: 1;
+  transition: color 0.3s;
+}
+.program:hover .program-num { color: var(--accent); }
+.program-body h3 {
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 500;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+.program-body p { color: var(--text-2); font-size: 0.97rem; line-height: 1.65; max-width: 560px; }
+.program-body .tag {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 10.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+.program-arrow {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-2);
+  transition: all 0.3s;
+}
+.program:hover .program-arrow { background: var(--text); color: var(--bg); border-color: var(--text); transform: rotate(-45deg); }
+.program-sublist {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+.sub-item { padding: 18px 20px; background: var(--surface-2); border-radius: var(--r); }
+.sub-item h4 { font-family: var(--serif); font-size: 1rem; margin-bottom: 6px; font-weight: 500; }
+.sub-item p { font-size: 0.88rem; color: var(--text-2); line-height: 1.55; }
+
+/* ——— ONLINE COACHING ——— */
+.online-coaching { background: var(--bg); }
+.online-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  margin-bottom: 56px;
+}
+.online-card {
+  background: var(--bg);
+  padding: 48px 36px;
+  transition: background 0.35s;
+  display: flex;
+  flex-direction: column;
+}
+.online-card:hover { background: var(--surface); }
+.online-num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 12.5px;
+  color: var(--text-3);
+  margin-bottom: 20px;
+  display: block;
+}
+.online-card h3 {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: 14px;
+}
+.online-card p { color: var(--text-2); font-size: 0.91rem; line-height: 1.65; flex: 1; }
+.online-enquire-link {
+  margin-top: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-3);
+  transition: color 0.25s;
+}
+.online-enquire-link::after { content: "→"; }
+.online-card:hover .online-enquire-link { color: var(--accent); }
+
+.online-enquire-block {
+  border: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+  padding: 64px 56px;
+  text-align: center;
+  background: var(--surface);
+}
+.online-enquire-block h3 {
+  font-family: var(--serif);
+  font-size: clamp(1.75rem, 3.2vw, 2.6rem);
+  font-weight: 400;
+  color: var(--text);
+  letter-spacing: -0.025em;
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+.online-enquire-block p {
+  color: var(--text-2);
+  font-size: 1.05rem;
+  max-width: 440px;
+  margin: 0 auto 36px;
+  line-height: 1.65;
+}
+.online-positioning {
+  text-align: center;
+  margin-top: 64px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1.35rem, 2.8vw, 2.1rem);
+  color: var(--text-2);
+  letter-spacing: -0.01em;
+}
+.online-positioning strong { color: var(--text); font-style: normal; font-weight: 500; }
+
+/* ——— AVAILABILITY ——— */
+.availability { background: var(--surface); }
+.slots-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.slot-card {
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+  padding: 36px 32px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.slot-card:hover { transform: translateY(-3px); border-color: var(--rule-hover); }
+.slot-card--accent {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.slot-card--accent .slot-desc { color: rgba(255,255,255,0.75); }
+.slot-card--accent .slot-tag {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.8);
+  border-color: rgba(255,255,255,0.2);
+}
+.slot-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-3);
+  border: 1px solid var(--rule);
+  color: var(--text);
+  margin-bottom: 20px;
+}
+.slot-icon svg { width: 21px; height: 21px; }
+.slot-card--accent .slot-icon { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); color: #fff; }
+.slot-title { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; margin-bottom: 10px; letter-spacing: -0.01em; }
+.slot-desc { color: var(--text-2); font-size: 0.94rem; line-height: 1.65; margin-bottom: 18px; }
+.slot-tag {
+  display: inline-block;
+  font-size: 9.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--text-2);
+  background: var(--surface-3);
+}
+
+/* Urgency */
+.urgency-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  color: var(--text-2);
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}
+.urgency-dot {
+  width: 6px; height: 6px;
+  background: #4ade80;
+  border-radius: 50%;
+  animation: blink 1.5s ease infinite;
+}
+@keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.25; } }
+
+.availability-cta { margin-top: 56px; text-align: center; }
+.availability-note { color: var(--text-2); font-family: var(--serif); font-style: italic; font-size: 1.05rem; margin-bottom: 20px; }
+
+/* ——— MID-PAGE CTA ——— */
+.lead-cta { background: var(--bg); padding: 100px 0; }
+.lead-cta-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+  padding: 72px 52px;
+}
+.lead-cta-inner h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  margin-bottom: 18px;
+  line-height: 1.12;
+}
+.lead-cta-inner h2 em { font-style: italic; font-weight: 300; color: var(--text-2); }
+.lead-cta-inner p { color: var(--text-2); font-size: 1.05rem; max-width: 460px; margin: 0 auto 32px; line-height: 1.65; }
+.lead-cta-goals { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 36px; }
+.lead-cta-goal {
+  padding: 9px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 12.5px;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--surface-2);
+}
+.lead-cta-goal:hover { border-color: var(--accent); color: var(--text); background: rgba(224,90,40,0.08); }
+
+/* ——— CONTACT ——— */
+.contact { background: var(--surface); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
+.contact-card {
+  background: var(--surface-2);
+  border-radius: var(--r-lg);
+  padding: 52px;
+  border: 1px solid var(--rule);
+}
+.contact-card.dark {
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 340px;
+  border-color: var(--rule);
+}
+.contact-item {
+  display: flex;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: start;
+}
+.contact-item:last-child { border-bottom: none; padding-bottom: 0; }
+.contact-item:first-child { padding-top: 0; }
+.contact-icon {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  border: 1px solid var(--rule);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.contact-icon svg { width: 16px; height: 16px; }
+.contact-item h4 { font-family: var(--serif); font-size: 1rem; margin-bottom: 4px; font-weight: 500; }
+.contact-item p, .contact-item a { color: var(--text-2); font-size: 0.94rem; }
+.contact-item a:hover { color: var(--accent); }
+.contact-card.dark .contact-lead {
+  font-family: var(--serif);
+  font-size: clamp(1.75rem, 2.8vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+}
+.contact-card.dark p { color: var(--text-2); line-height: 1.65; margin-bottom: 32px; }
+
+/* ——— FINAL CTA ——— */
+.final {
+  background: var(--bg);
+  color: var(--text);
+  padding: 160px 0;
+  position: relative;
+  overflow: hidden;
+}
+.final::before {
+  content: "JIU JITSU";
+  position: absolute;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(16vw, 22vw, 28vw);
+  color: rgba(255,255,255,0.025);
+  line-height: 1;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: -0.04em;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.final .container { position: relative; z-index: 2; text-align: center; }
+.final h2 { color: var(--text); margin: 24px auto 28px; max-width: 14ch; }
+.final h2 em { font-style: italic; color: var(--text-2); }
+.final p { color: var(--text-2); font-size: 1.1rem; max-width: 480px; margin: 0 auto 48px; }
+.final-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+/* ——— FOOTER ——— */
+footer {
+  background: var(--surface);
+  color: var(--text-2);
+  padding: 72px 0 32px;
+  border-top: 1px solid var(--rule);
+}
+.footer-center {
+  text-align: center;
+  margin-bottom: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.footer-logo-svg { height: clamp(52px, 7vw, 76px); width: auto; display: block; opacity: 0.7; }
+.footer-tag { color: var(--text-2); font-family: var(--serif); font-style: italic; font-size: 1.05rem; }
+.footer-ig {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-2);
+  font-size: 0.93rem;
+  padding: 10px 22px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  transition: all 0.2s;
+  margin-top: 6px;
+}
+.footer-ig:hover { background: var(--text); color: var(--bg); border-color: var(--text); }
+.footer-ig svg { width: 15px; height: 15px; }
+.footer-bottom {
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.8rem;
+  color: var(--text-3);
+}
+.footer-bottom em { font-family: var(--serif); font-style: italic; font-size: 0.93rem; color: var(--text-2); }
+
+/* ——— STICKY MOBILE CTA ——— */
+.sticky-cta {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 90;
+  background: rgba(10,10,10,0.96);
+  backdrop-filter: blur(16px);
+  border-top: 1px solid var(--rule);
+  padding: 16px 24px;
+}
+.sticky-cta-inner { display: flex; gap: 10px; }
+.sticky-cta .btn { flex: 1; justify-content: center; }
+
+/* ——— RESPONSIVE ——— */
+@media (max-width: 1024px) {
+  .section-head { grid-template-columns: 1fr; gap: 24px; }
+  .coach-grid { grid-template-columns: 1fr; gap: 40px; }
+  .coach-media { position: static; max-width: 400px; }
+  .solution-grid { grid-template-columns: repeat(2, 1fr); }
+  .why-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .transfer-cards { grid-template-columns: repeat(2, 1fr); }
+  .real-life-grid { grid-template-columns: 1fr; gap: 40px; }
+  .real-life-stats { grid-template-columns: repeat(3, 1fr); }
+  .slots-grid { grid-template-columns: 1fr; }
+  .online-grid { grid-template-columns: repeat(2, 1fr); }
+  .proof-inner { grid-template-columns: repeat(2, 1fr); }
+  .proof-item:nth-child(2) { border-right: none; }
+  .proof-item:nth-child(3) { border-top: 1px solid var(--rule); }
+  .proof-item:nth-child(4) { border-top: 1px solid var(--rule); border-right: none; }
+}
+
+@media (max-width: 768px) {
+  .sticky-cta { display: block; }
+  .container { padding: 0 20px; }
+  section { padding: 80px 0; }
+  .coach { padding: 80px 0; }
+  .philosophy { padding: 100px 0; }
+  .final { padding: 100px 0; }
+  .hero { padding: 120px 0 120px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+  .hero-meta { text-align: left; }
+  .hero-trust { grid-template-columns: repeat(3, auto); gap: 24px; }
+  .problem-grid { grid-template-columns: 1fr; }
+  .problem-item { border-right: none; border-bottom: 1px solid var(--rule); }
+  .problem-item:last-child { border-bottom: none; }
+  .philosophy-grid { grid-template-columns: 1fr; }
+  .philosophy-card { padding: 48px 32px; }
+  .philosophy-card .letter { font-size: 4rem; margin-bottom: 20px; }
+  .online-grid { grid-template-columns: 1fr; }
+  .online-enquire-block { padding: 48px 28px; }
+  .program { grid-template-columns: auto 1fr; gap: 20px; padding: 32px 0; }
+  .program-num { font-size: 2.2rem; }
+  .program-arrow { display: none; }
+  .program:hover { padding-left: 0; padding-right: 0; }
+  .program-sublist { grid-template-columns: 1fr; }
+  .real-life-stats { grid-template-columns: 1fr; }
+  .transfer-cards { grid-template-columns: 1fr; }
+  .contact-card { padding: 32px; }
+  .contact-card.dark { min-height: auto; }
+  .why-item { padding: 28px; flex-direction: column; gap: 12px; }
+  .why-item-num { font-size: 2.2rem; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .lead-cta-inner { padding: 48px 28px; }
+  .proof-inner { grid-template-columns: repeat(2, 1fr); }
+  .nav-wordmark { display: none; }
+  .mats-block { padding: 56px 28px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="container">
+    <a href="#" class="nav-logo">
+      <svg class="nav-logo-svg" viewBox="0 0 220 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Wellbeing Jiu Jitsu">
+        <path d="M12 18 L80 18 L46 64 Z" stroke="rgba(240,237,232,0.88)" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+        <path d="M80 18 C98 18 106 42 124 42 C142 42 150 18 168 18 C182 18 190 30 188 42" stroke="rgba(240,237,232,0.88)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <path d="M46 64 C62 64 74 42 92 42 C110 42 118 64 136 64" stroke="rgba(240,237,232,0.88)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span class="nav-wordmark">Wellbeing <em>Jiu Jitsu</em></span>
+    </a>
+    <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="nav-cta">Book Free Class</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-logo-wrap">
+      <svg class="hero-logo-svg" viewBox="0 0 340 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Wellbeing Jiu Jitsu">
+        <path d="M18 24 L120 24 L69 102 Z" stroke="rgba(240,237,232,0.82)" stroke-width="4.5" stroke-linejoin="round" fill="none"/>
+        <path d="M120 24 C144 24 158 64 182 64 C206 64 220 24 244 24 C264 24 274 42 272 64" stroke="rgba(240,237,232,0.82)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+        <path d="M69 102 C90 102 108 64 132 64 C156 64 170 102 194 102 C216 102 230 82 232 64" stroke="rgba(240,237,232,0.82)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+      </svg>
+      <p class="hero-tagline">Empower your mind · Strengthen your body</p>
+    </div>
+
+    <div>
+      <span class="hero-pill">
+        <span class="hero-pill-dot"></span>
+        First class is free
+      </span>
+    </div>
+
+    <div class="hero-grid">
+      <h1 class="display">Start your <em>journey</em>, not just a workout.</h1>
+      <div class="hero-meta">
+        <strong>Wellbeing Jiu Jitsu</strong>
+        Private &amp; Beginner-Friendly<br>
+        Est. Niterói · Based in New Zealand
+      </div>
+    </div>
+
+    <div class="hero-ctas">
+      <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="btn btn-accent">
+        Book Your Free Class →
+      </a>
+      <a href="#availability" class="btn btn-ghost">Check Availability</a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-item">
+        <span class="trust-num">4yr</span>
+        <span class="trust-label">Black Belt Coach</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">100%</span>
+        <span class="trust-label">Beginner Friendly</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">Free</span>
+        <span class="trust-label">First Class</span>
+      </div>
+    </div>
+
+  </div>
+  <div class="scroll-indicator">Scroll</div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Beginner friendly</span>
+    <span>No pressure</span>
+    <span>Step by step</span>
+    <span>Ego-free</span>
+    <span>Private coaching</span>
+    <span>Black belt coaching</span>
+    <span>Online coaching</span>
+    <span>Video analysis</span>
+    <span>Train anywhere</span>
+    <span>First class free</span>
+    <span>Beginner friendly</span>
+    <span>No pressure</span>
+    <span>Step by step</span>
+    <span>Ego-free</span>
+    <span>Private coaching</span>
+    <span>Black belt coaching</span>
+    <span>Online coaching</span>
+    <span>Video analysis</span>
+    <span>Train anywhere</span>
+    <span>First class free</span>
+  </div>
+</div>
+
+<!-- SOCIAL PROOF BAR -->
+<div class="proof-bar">
+  <div class="container">
+    <div class="proof-inner reveal">
+      <div class="proof-item">
+        <div class="proof-num"><em>4</em></div>
+        <div class="proof-label">Year Black Belt</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-num">100<em>%</em></div>
+        <div class="proof-label">Ego-free environment</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-num">1<em>:1</em></div>
+        <div class="proof-label">Private coaching available</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-num"><em>Free</em></div>
+        <div class="proof-label">First class, no commitment</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="problem" id="problem">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Hesitation</span>
+      <div>
+        <h2 class="display">Starting something new <em>feels</em> bigger than it is.</h2>
+      </div>
+    </div>
+    <div class="problem-grid reveal">
+      <div class="problem-item">
+        <span class="q-num">01</span>
+        <p>"I'm not fit enough yet."</p>
+      </div>
+      <div class="problem-item">
+        <span class="q-num">02</span>
+        <p>"I don't want to feel out of place."</p>
+      </div>
+      <div class="problem-item">
+        <span class="q-num">03</span>
+        <p>"What if I don't know what I'm doing?"</p>
+      </div>
+    </div>
+    <div class="problem-close reveal">
+      <p>Most people don't struggle with effort — <em>they struggle with where to start.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What You Get</span>
+      <div>
+        <h2 class="display">A place to train where you actually <em>enjoy</em> the process.</h2>
+        <p class="lede" style="margin-top:24px;">This is where effort meets care. Where real progress happens because the environment is designed for it.</p>
+      </div>
+    </div>
+    <div class="solution-grid reveal">
+      <div class="solution-item">
+        <span class="num">01</span>
+        <h3>Stronger<br>&amp; Fitter</h3>
+        <p>Real strength and endurance built through training you'll actually look forward to.</p>
+      </div>
+      <div class="solution-item">
+        <span class="num">02</span>
+        <h3>Quiet<br>Confidence</h3>
+        <p>The kind you carry off the mats — in how you walk, speak, and show up for your life.</p>
+      </div>
+      <div class="solution-item">
+        <span class="num">03</span>
+        <h3>Practical<br>Self-Defense</h3>
+        <p>Techniques rooted in Brazilian Jiu-Jitsu's time-tested effectiveness. No theatrics.</p>
+      </div>
+      <div class="solution-item">
+        <span class="num">04</span>
+        <h3>Supportive<br>Community</h3>
+        <p>Training partners who want you to win. A room where everyone is rooting for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="container">
+    <div class="section-head-center reveal">
+      <span class="eyebrow eyebrow--center">Why Choose Us</span>
+      <h2 class="display" style="margin-top:20px;">We're not just another <em>gym</em>.</h2>
+      <p class="lede" style="margin:20px auto 0;">We're here to help you become a better version of yourself — mentally and physically.</p>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-item">
+        <div class="why-item-num">01</div>
+        <div>
+          <h3>Mental &amp; Physical Wellbeing</h3>
+          <p>Your mind matters as much as your body. We train both and never treat one without the other.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-item-num">02</div>
+        <div>
+          <h3>Ego-Free Environment</h3>
+          <p>Train in a friendly atmosphere where everyone supports everyone. No intimidation. Just growth.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-item-num">03</div>
+        <div>
+          <h3>Personalized Coaching</h3>
+          <p>Your coaching is shaped around your goals — fitness, self-defense, competition, or all three.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-item-num">04</div>
+        <div>
+          <h3>Private &amp; Intentional</h3>
+          <p>Small groups, deep attention, and training that actually moves you forward at your pace.</p>
+        </div>
+      </div>
+    </div>
+    <p class="why-tag reveal" style="margin-top:48px;">Whether it's fitness, self-defense, or competing — we've got your back.</p>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="philosophy" id="philosophy">
+  <div class="container">
+    <div class="philosophy-intro reveal">
+      <span class="eyebrow eyebrow--center">The Philosophy</span>
+      <h2 class="display" style="margin-top:20px; margin-bottom:24px;">Empower your mind. <em>Strengthen your body.</em></h2>
+      <p>Jiu-Jitsu is more than technique on the mats. It's a practice of self-development where every roll teaches you something about discipline, patience, and the kind of person you want to become.</p>
+    </div>
+    <div class="philosophy-grid reveal">
+      <div class="philosophy-card">
+        <span class="letter">M</span>
+        <h3>Mind</h3>
+        <p>Jiu-Jitsu sharpens how you think under pressure. It teaches you to stay calm when things get hard, and to stay humble when things go well.</p>
+      </div>
+      <div class="philosophy-card">
+        <span class="letter">B</span>
+        <h3>Body</h3>
+        <p>Training builds real strength — not the kind you post, but the kind you live with. Better posture, better breathing, better movement.</p>
+      </div>
+      <div class="philosophy-card">
+        <span class="letter">D</span>
+        <h3>Discipline</h3>
+        <p>Showing up <em>is</em> the practice. Every class you choose the harder thing, you build a habit of follow-through that shows up everywhere in life.</p>
+      </div>
+      <div class="philosophy-card">
+        <span class="letter">B</span>
+        <h3>Balance</h3>
+        <p>The mats are a reset button. In a world of noise, this is where you return to yourself — present, focused, grounded. That balance follows you home.</p>
+      </div>
+    </div>
+    <p class="philosophy-tagline reveal">A lifestyle, <strong>not a sport.</strong></p>
+  </div>
+</section>
+
+<!-- COACH -->
+<section class="coach" id="coach">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">About The Coach</span>
+      <div>
+        <h2 class="display">Coached by someone who genuinely <em>cares</em> about your progress.</h2>
+      </div>
+    </div>
+    <div class="coach-grid reveal">
+      <div class="coach-media">
+        <div class="coach-img-frame">
+          <img src="image.png" alt="Coach Oliveira — 4-year Black Belt, Wellbeing Jiu Jitsu">
+          <div class="coach-sticker">
+            <div>
+              <div class="coach-sticker-name">Coach Oliveira</div>
+              <div class="coach-sticker-sub">4 Year Black Belt</div>
+            </div>
+            <div class="belt-dot"></div>
+          </div>
+        </div>
+      </div>
+      <div class="coach-body">
+        <p class="first-para">For me, Jiu-Jitsu goes far beyond competition — it's a lifestyle and a tool for self-development, helping to build strength of mind and body, discipline, and balance in everyday life.</p>
+        <p>As a 4-year black belt, my focus is simple: helping you feel comfortable and improve at your own pace. You'll understand each technique step by step, feel supported from your very first class, and build confidence that carries onto and off the mats.</p>
+        <h3 class="display" style="font-size:1.55rem; margin-top:44px; margin-bottom:8px;">The Path</h3>
+        <div class="journey">
+          <div class="journey-item">
+            <span class="jloc">Where it began</span>
+            <h4>New Era Checkmat</h4>
+            <p>I started training at New Era Checkmat in Niterói, Rio de Janeiro — where I first fell in love with the art of Brazilian Jiu-Jitsu.</p>
+          </div>
+          <div class="journey-item">
+            <span class="jloc">Deepening the practice</span>
+            <h4>Under Sensei Douglas Santos · New Zealand</h4>
+            <p>After moving to New Zealand, I continued my path under Sensei Douglas Santos, refining my technique and deepening my understanding of what Jiu-Jitsu truly represents.</p>
+          </div>
+          <div class="journey-item">
+            <span class="jloc">Today</span>
+            <h4>Teaching the art as a way of life</h4>
+            <p>I now focus on bringing that same spirit to every student — coaching with the belief that Jiu-Jitsu is a lifestyle, built through patience, consistency, and a willingness to grow.</p>
+          </div>
+        </div>
+        <blockquote class="pull-quote">"Jiu Jitsu should build you up, not break you down."</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR NORMAL PEOPLE -->
+<section class="real-life" id="real-life">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">For Normal People</span>
+      <div>
+        <h2 class="display">Jiu Jitsu for people with <em>jobs</em>, <em>families</em>, and <em>a life outside the gym</em>.</h2>
+        <p class="lede" style="margin-top:24px;">I'm a civil engineer. I train, coach, and work a career — and I know what it takes to fit all of that into a real week. This school is built for people like you.</p>
+      </div>
+    </div>
+    <div class="real-life-grid reveal">
+      <div class="real-life-story">
+        <span class="eyebrow" style="margin-bottom:18px;">My Story</span>
+        <h3 class="display" style="font-size:clamp(1.5rem,2.2vw,1.9rem); margin-bottom:20px;">From zero in New Zealand to <em>Project Controls Specialist</em>.</h3>
+        <p>When I arrived in New Zealand, I was starting from zero — new country, new language, new industry. Jiu Jitsu was the constant that kept me sharp, composed, and resilient through every step.</p>
+        <p>Within a few years I went from the very bottom of the ladder to working as a Project Controls Specialist on a Major Project — a role that demands discipline, pressure management, clear thinking, and the ability to problem-solve when things don't go to plan. Everything Jiu Jitsu trained into me.</p>
+        <p>I don't think this is a coincidence. The mat is a rehearsal for the rest of your life.</p>
+      </div>
+      <div class="real-life-stats">
+        <div class="stat-tile">
+          <span class="stat-num">0 → 1</span>
+          <span class="stat-label">Starting over in a new country</span>
+        </div>
+        <div class="stat-tile stat-tile--accent">
+          <span class="stat-num">Major Project</span>
+          <span class="stat-label">Project Controls Specialist role</span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-num">4 yrs</span>
+          <span class="stat-label">Black belt · daily practice</span>
+        </div>
+      </div>
+    </div>
+    <div class="transfer-grid reveal">
+      <div class="transfer-head">
+        <span class="eyebrow">What the mat teaches</span>
+        <h3 class="display" style="font-size:clamp(1.45rem,2vw,1.85rem); margin-top:14px;">Skills that translate directly into your <em>career</em> and <em>everyday life</em>.</h3>
+      </div>
+      <div class="transfer-cards">
+        <div class="transfer-card">
+          <span class="transfer-num">01</span>
+          <h4>Composure under pressure</h4>
+          <p>Rolling teaches you to stay calm when someone is making your life uncomfortable — the same nervous system you use in meetings, deadlines, and tough conversations.</p>
+        </div>
+        <div class="transfer-card">
+          <span class="transfer-num">02</span>
+          <h4>Problem-solving in real time</h4>
+          <p>Every roll is a live puzzle. You learn to read situations, find leverage, and change plans without losing focus — exactly what senior work asks of you.</p>
+        </div>
+        <div class="transfer-card">
+          <span class="transfer-num">03</span>
+          <h4>Consistency over intensity</h4>
+          <p>Nobody gets good at jiu jitsu in a burst. Just like a career, progress is built through small reps, compounded over years. You learn to trust the process.</p>
+        </div>
+        <div class="transfer-card">
+          <span class="transfer-num">04</span>
+          <h4>Humility and growth</h4>
+          <p>The mat removes ego. You tap, you learn, you come back better. That mindset makes you easier to work with and faster to grow.</p>
+        </div>
+        <div class="transfer-card">
+          <span class="transfer-num">05</span>
+          <h4>Health and energy</h4>
+          <p>A strong body supports a sharp mind. Training keeps you mobile, resilient, and energised — so you can actually enjoy the career and the life you're building.</p>
+        </div>
+        <div class="transfer-card">
+          <span class="transfer-num">06</span>
+          <h4>Discipline and identity</h4>
+          <p>Showing up consistently — even on tough days — builds an identity of someone who follows through. That identity quietly changes the rest of your life.</p>
+        </div>
+      </div>
+    </div>
+    <blockquote class="pull-quote reveal" style="max-width:760px; margin:72px auto 0;">
+      "Jiu Jitsu didn't just build my body — it built the person who could take on a new country, a new language, and a new career. It can do the same for you."
+    </blockquote>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="mats-block reveal">
+      <span class="eyebrow eyebrow--center" style="justify-content:center;">On The Mats</span>
+      <h2 class="display" style="margin-top:20px;">Real moments. <em>Real training.</em></h2>
+      <p class="lede">Follow along on Instagram for daily techniques, community highlights, and what training really looks like.</p>
+      <a href="https://www.instagram.com/wellbeingjiujitsu/" target="_blank" rel="noopener" class="btn btn-accent" style="margin-top:8px;">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+        Follow @wellbeingjiujitsu
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Your Path</span>
+      <div>
+        <h2 class="display">Start with a <em>simple</em> first step.</h2>
+        <p class="lede" style="margin-top:20px;">You don't need to figure everything out before starting. We guide you through a clear path so you feel comfortable from day one.</p>
+      </div>
+    </div>
+    <div class="programs-list reveal">
+      <div class="program">
+        <span class="program-num">01</span>
+        <div class="program-body">
+          <h3>Free Introduction Class</h3>
+          <p>Your first class — on us. We walk you through everything step by step so you don't feel lost or out of place. No commitment, no pressure.</p>
+          <span class="tag">100% free · No experience needed</span>
+        </div>
+        <div class="program-arrow">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </div>
+      </div>
+      <div class="program">
+        <span class="program-num">02</span>
+        <div class="program-body">
+          <h3>Beginner Program</h3>
+          <p>If you enjoy your first class, we'll build your confidence over the next few weeks. You'll learn the fundamentals, get comfortable on the mats, and start seeing real progress.</p>
+          <span class="tag">For complete beginners</span>
+        </div>
+        <div class="program-arrow">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </div>
+      </div>
+      <div class="program">
+        <span class="program-num">03</span>
+        <div class="program-body">
+          <h3>Ongoing Training</h3>
+          <p>Once you're comfortable, we'll guide you into the right class for your level.</p>
+          <div class="program-sublist">
+            <div class="sub-item">
+              <h4>Fundamentals</h4>
+              <p>Learn the basics and build confidence step by step.</p>
+            </div>
+            <div class="sub-item">
+              <h4>Advanced</h4>
+              <p>Refine technique and train at a higher level.</p>
+            </div>
+            <div class="sub-item">
+              <h4>Kids Classes</h4>
+              <p>Fun, structured training that builds confidence and discipline.</p>
+            </div>
+          </div>
+        </div>
+        <div class="program-arrow">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ONLINE COACHING -->
+<section class="online-coaching" id="online">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Train From Anywhere</span>
+      <div>
+        <h2 class="display">Online coaching for faster, <em>clearer</em> progress.</h2>
+        <p class="lede" style="margin-top:24px;">Video analysis and live coaching, wherever you are in the world. We don't just teach technique — we build clarity, confidence, and faster learning.</p>
+      </div>
+    </div>
+    <div class="online-grid reveal">
+      <div class="online-card">
+        <span class="online-num">01</span>
+        <h3>Premium 1:1 Video Analysis</h3>
+        <p>Send your rolling, drilling or competition footage. Get a detailed breakdown with voice-over, drawing and slow motion. Framework: posture, base, connection, decisions.</p>
+        <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="online-enquire-link">Enquire for details</a>
+      </div>
+      <div class="online-card">
+        <span class="online-num">02</span>
+        <h3>Live 1:1 Coaching</h3>
+        <p>Weekly calls to review footage together, assign your weekly focus, with WhatsApp support and mindset coaching between sessions.</p>
+        <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="online-enquire-link">Enquire for details</a>
+      </div>
+      <div class="online-card">
+        <span class="online-num">03</span>
+        <h3>Send &amp; Fix (Async)</h3>
+        <p>Upload clips anytime. Feedback within 24–48 hours. Available in flexible packages — fully scalable and adaptable to your schedule.</p>
+        <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="online-enquire-link">Enquire for details</a>
+      </div>
+      <div class="online-card">
+        <span class="online-num">04</span>
+        <h3>Positional Programs</h3>
+        <p>4-week deep dives into a specific position. Structured weekly progression with feedback, checklists, and a clear path forward.</p>
+        <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="online-enquire-link">Enquire for details</a>
+      </div>
+      <div class="online-card">
+        <span class="online-num">05</span>
+        <h3>Group Analysis</h3>
+        <p>Weekly Zoom with a small group. Review each other's footage, spot patterns, and learn from the group. Great for community and insight.</p>
+        <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="online-enquire-link">Enquire for details</a>
+      </div>
+      <div class="online-card">
+        <span class="online-num">06</span>
+        <h3>Match Breakdown Club</h3>
+        <p>Monthly deep dives into your rolls and pro matches. Learn to see the game through a black belt's eyes — positional awareness, decision-making, next-level thinking.</p>
+        <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="online-enquire-link">Enquire for details</a>
+      </div>
+    </div>
+    <div class="online-enquire-block reveal">
+      <span class="eyebrow eyebrow--center" style="justify-content:center; margin-bottom:20px;">Custom packages available</span>
+      <h3>Not sure which programme fits you?</h3>
+      <p>Send us a message and we'll put together the right plan for your level, schedule, and goals. No pressure — just a conversation.</p>
+      <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="btn btn-white">
+        Message Us on Instagram
+      </a>
+    </div>
+    <p class="online-positioning reveal">Don't just learn technique — <strong>gain clarity, confidence, and faster progress.</strong></p>
+  </div>
+</section>
+
+<!-- AVAILABILITY -->
+<section class="availability" id="availability">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Private &amp; Semi-Private</span>
+      <div>
+        <h2 class="display">Train on <em>your</em> schedule.</h2>
+        <p class="lede" style="margin-top:20px;">Private and semi-private lessons tailored to your goals. No rigid timetables — just message to check availability and pick a time that works.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-bottom:8px;" class="reveal">
+      <span class="urgency-pill">
+        <span class="urgency-dot"></span>
+        Limited spots available this month
+      </span>
+    </div>
+    <div class="slots-grid reveal">
+      <div class="slot-card">
+        <div class="slot-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </div>
+        <h3 class="slot-title">Early Birds</h3>
+        <p class="slot-desc">Start the day on the mats. Morning sessions for those who like to train before life gets loud.</p>
+        <span class="slot-tag">Mornings</span>
+      </div>
+      <div class="slot-card">
+        <div class="slot-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </div>
+        <h3 class="slot-title">After Work</h3>
+        <p class="slot-desc">Afternoon and evening slots for busy people — unwind, move, and reset after a long day.</p>
+        <span class="slot-tag">Afternoon · Night</span>
+      </div>
+      <div class="slot-card slot-card--accent">
+        <div class="slot-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="slot-title">Semi-Private</h3>
+        <p class="slot-desc">Bring a partner or a small crew. Same coach, same attention — split the cost, share the progress.</p>
+        <span class="slot-tag">1-on-1 · 1-on-2 · small groups</span>
+      </div>
+    </div>
+    <div class="availability-cta reveal">
+      <p class="availability-note">Slots fill up fast. Message us to lock in your spot.</p>
+      <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="btn btn-accent">
+        Book Free Class →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- MID-PAGE LEAD CTA -->
+<section class="lead-cta">
+  <div class="container">
+    <div class="lead-cta-inner reveal">
+      <span class="eyebrow eyebrow--center" style="justify-content:center; margin-bottom:20px;">What's your goal?</span>
+      <h2>Tell us what you want <em>to achieve</em> — we'll show you how.</h2>
+      <p>Whether you want to get fit, build confidence, learn self-defense, or compete — every goal starts with the same first step.</p>
+      <div class="lead-cta-goals">
+        <span class="lead-cta-goal">Get fit</span>
+        <span class="lead-cta-goal">Build confidence</span>
+        <span class="lead-cta-goal">Self-defense</span>
+        <span class="lead-cta-goal">Compete</span>
+        <span class="lead-cta-goal">Stress relief</span>
+        <span class="lead-cta-goal">Try something new</span>
+      </div>
+      <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="btn btn-accent">
+        Tell us your goal →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><h2 class="display">Train with us.</h2></div>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-card">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h4>Location</h4>
+            <p>2/20 Glamorgan Drive<br>Torbay, Auckland</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>
+          </div>
+          <div>
+            <h4>Instagram</h4>
+            <p><a href="https://www.instagram.com/wellbeingjiujitsu/" target="_blank" rel="noopener">@wellbeingjiujitsu</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h4>Hours</h4>
+            <p>Mon–Fri: 6:30 AM – 9:00 PM<br>Weekends: Morning Classes</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-card dark">
+        <div>
+          <p class="contact-lead">Questions?<br>Send us a DM.</p>
+          <p>We respond fast. Whether you're curious about a class, want to know if you'll be a good fit, or you're ready to show up — just message us.</p>
+        </div>
+        <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="btn btn-accent" style="align-self:flex-start;">
+          Message Us →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="container">
+    <span class="eyebrow eyebrow--center" style="justify-content:center; color:var(--text-2);">Final Word</span>
+    <h2 class="display">Your first class is <em>free.</em></h2>
+    <p>No experience needed. No pressure. Just show up — the mats will handle the rest.</p>
+    <div class="final-ctas">
+      <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="btn btn-accent">
+        Book Free Class →
+      </a>
+      <a href="https://www.instagram.com/wellbeingjiujitsu/" target="_blank" rel="noopener" class="btn btn-ghost">
+        Follow Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-center">
+      <svg class="footer-logo-svg" viewBox="0 0 280 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Wellbeing Jiu Jitsu">
+        <path d="M14 20 L96 20 L55 82 Z" stroke="rgba(240,237,232,0.65)" stroke-width="4" stroke-linejoin="round" fill="none"/>
+        <path d="M96 20 C116 20 126 52 148 52 C170 52 180 20 200 20 C218 20 228 36 226 52" stroke="rgba(240,237,232,0.65)" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M55 82 C74 82 88 52 110 52 C132 52 142 82 164 82 C184 82 196 66 198 52" stroke="rgba(240,237,232,0.65)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </svg>
+      <p class="footer-tag">A lifestyle, not just a sport.</p>
+      <a href="https://www.instagram.com/wellbeingjiujitsu/" target="_blank" rel="noopener" class="footer-ig">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+        @wellbeingjiujitsu
+      </a>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Wellbeing Jiu Jitsu. All rights reserved.</span>
+      <em>"Jiu Jitsu should build you up, not break you down."</em>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="sticky-cta-inner">
+    <a href="https://ig.me/m/wellbeingjiujitsu" target="_blank" rel="noopener" class="btn btn-accent" style="font-size:12px; padding:14px 20px;">Book Free Class →</a>
+    <a href="https://www.instagram.com/wellbeingjiujitsu/" target="_blank" rel="noopener" class="btn btn-ghost" style="font-size:12px; padding:14px 20px;">Follow</a>
+  </div>
+</div>
+
+<script>
+  // Nav scroll state
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  // Scroll reveal — blur + opacity + translateY
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -48px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Goal tags → Instagram DM
+  document.querySelectorAll('.lead-cta-goal').forEach(tag => {
+    tag.addEventListener('click', () => {
+      window.open('https://ig.me/m/wellbeingjiujitsu', '_blank', 'noopener');
+    });
+    tag.style.cursor = 'pointer';
+  });
+
+  // Hide sticky CTA after final section scrolled into view
+  const finalEl = document.querySelector('.final');
+  const stickyEl = document.getElementById('stickyCta');
+  if (finalEl && stickyEl) {
+    const stickyObs = new IntersectionObserver(([e]) => {
+      stickyEl.style.opacity = e.isIntersecting ? '0' : '1';
+      stickyEl.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
+    }, { threshold: 0.1 });
+    stickyObs.observe(finalEl);
+    stickyEl.style.transition = 'opacity 0.3s';
+  }
+</script>
+</body>
+</html>
